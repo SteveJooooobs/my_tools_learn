@@ -1,0 +1,4 @@
+log_level: INFO
+
+text_cleaner:
+  remove_empty_lines: true
